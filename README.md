@@ -2,5 +2,5 @@ AIM: Create Android Application to demonstrate Frame by frame animation and spla
 
 OUTPUT:
 
-<img width="1478" height="901" alt="image" src="https://github.com/user-attachments/assets/0f2a620b-eecf-43ef-a526-dc6ef5eacefe" />
+![WhatsApp Image 2025-11-28 at 09 55 34_e0edfcb1](https://github.com/user-attachments/assets/a06e88b5-7e40-49cc-840c-ee4f10dfe810)
 
